@@ -17,3 +17,9 @@ Afterwards a dialog opens to configure the preset. You can add a _name_, a _desc
 
 ### Update a preset
 When selecting a preset from the list and clicking **Update**, the selected preset will save the current state but keep the filtering settings.
+
+### Settings
+You can customize the extensions behaviour in the settings dialog:
+
+* **Bind recall action**: Define midi cc or osc float messages to recall a preset. The midi cc value or osc float value define the recall id of the preset to be recalled.
+* **Bind toggle track visibility action**: Bind a shortcut to an action that toggles between showing/hiding muted tracks.
