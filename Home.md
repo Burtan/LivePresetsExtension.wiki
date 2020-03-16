@@ -23,3 +23,5 @@ You can customize the extensions behaviour in the settings dialog:
 
 * **Bind recall action**: Define midi cc or osc float messages to recall a preset. The midi cc value or osc float value define the recall id of the preset to be recalled.
 * **Bind toggle track visibility action**: Bind a shortcut to an action that toggles between showing/hiding muted tracks.
+
+... to be continued
