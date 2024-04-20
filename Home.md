@@ -37,9 +37,10 @@ Kontakt=2
 ReaNINJAM=0
 ```
 * 0 means no recalling.
-* 1 means recalling the plugin's preset
-* 2 means recalling the plugin's parameter 
+* 1 means recalling the fx's preset
+* 2 means recalling the fx's parameters
 
 You can set the default behaviour and add custom settings under [strategies]. The behaviour is set accordingly when the entry is found in the fx's name. The last found entry wins. "JS: MIDI Program/Bank Switch on Load" is hard-coded to also send its midi command on switching presets.
+Loading a fx's preset is the most accurate in recalling, but it is slow when a fx loads samples. Loading the fx's parameters is always fast, but might miss some parameters. You can also recall nothing and use the "JS: MIDI Program/Bank Switch on Load" fx to send midi commands on preset switching. This is the fastest, but the most work to setup.
 
 to be continued ...
