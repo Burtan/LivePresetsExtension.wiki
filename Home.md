@@ -24,4 +24,22 @@ You can customize the extensions behaviour in the settings dialog:
 * **Bind recall action**: Define midi cc or osc float messages to recall a preset. The midi cc value or osc float value define the recall id of the preset to be recalled.
 * **Bind toggle track visibility action**: Bind a shortcut to an action that toggles between showing/hiding muted tracks.
 
+### Recalling fx settings
+The way to recall fx settings determined via the file "LPE_plugin_recall_strategies.ini" in your REAPER configs folder. It will look similiar to this:
+```
+[general]
+version=1
+default=0
+[strategies]
+CFX=0
+JS: MIDI=2
+Kontakt=2
+ReaNINJAM=0
+```
+* 0 means no recalling.
+* 1 means recalling the plugin's preset
+* 2 means recalling the plugin's parameter 
+
+You can set the default behaviour and add custom settings under [strategies]. The behaviour is set accordingly when the entry is found in the fx's name. The last found entry wins. "JS: MIDI Program/Bank Switch on Load" is hard-coded to also send its midi command on switching presets.
+
 to be continued ...
